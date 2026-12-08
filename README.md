@@ -17,7 +17,8 @@
 
 1. **Clone repo**
    ```bash
-   git clone https://github.com/your-username/drip-app.git
-   cd drip-app
+   git clone https://github.com/HoangLongg17/Coffee-App_TELIET.git
+   Mở Visual Code chọn File - Open folder - Chọn thư mục vừa clone
 1. **Cài dependencies**
    npm install # hoặc yarn install
+   npm start
